@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voucherbox.alexloth.com/sitemap.xml

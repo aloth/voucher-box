@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Voucher Box</title>
+<meta name="description" content="Privacy Policy for Voucher Box on iPhone and iPad. Private iCloud storage, on-device Vision OCR, Face ID lock, and zero-knowledge Apple Wallet pass signing.">
+<link rel="canonical" href="https://voucherbox.alexloth.com/privacy.html">
+<link rel="icon" href="img/apple-touch-icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  background:#f8fafc;color:#0f172a;line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px;margin:0 auto;padding:48px 20px 72px}
+.back{display:inline-flex;align-items:center;gap:6px;color:#047857;font-weight:600;font-size:0.9rem;text-decoration:none;margin-bottom:24px}
+.back:hover{text-decoration:underline}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:20px;padding:36px 32px;box-shadow:0 8px 24px rgba(15,23,42,0.04)}
+@media(max-width:600px){.card{padding:24px 20px}}
+h1{font-size:clamp(1.7rem,4vw,2.25rem);font-weight:800;letter-spacing:-0.025em;margin-bottom:6px}
+.meta{color:#64748b;font-size:0.9rem;margin-bottom:28px}
+h2{font-size:1.15rem;font-weight:700;margin:28px 0 10px;color:#0f172a}
+p{margin-bottom:14px;color:#334155;font-size:0.96rem}
+ul{margin:0 0 16px 20px;color:#334155;font-size:0.96rem}
+li{margin-bottom:6px}
+code{background:#f1f5f9;padding:2px 6px;border-radius:6px;font-size:0.88em;color:#0f172a}
+a{color:#047857}
+.highlight{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;padding:14px 16px;margin:16px 0;color:#065f46;font-size:0.94rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">&larr; Back to Voucher Box</a>
+  <article class="card">
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>App:</strong> Voucher Box (iOS / iPadOS) &middot; <strong>Effective Date:</strong> December 2, 2026</p>
+
+    <div class="highlight">
+      <strong>Short version:</strong> Your gift cards, voucher codes, PINs, balances, spend history, and custom photos stay on your device and in your personal iCloud. We run zero ad trackers, zero analytics SDKs, and require no user account.
+    </div>
+
+    <h2>1. Controller</h2>
+    <p>Voucher Box ("the App") is operated by Alexander Loth ("we", "us", or "our"). Contact: <a href="mailto:home@alexloth.com">home@alexloth.com</a>. We comply with applicable data protection laws including GDPR and CCPA.</p>
+
+    <h2>2. Data Stored Locally and in Your Personal iCloud</h2>
+    <p>All gift cards, promo codes, renewal deadlines, remaining balances, spend history entries, notes, and optional custom card logos you enter are stored locally in the App's iOS sandbox (SwiftData) and, when iCloud Sync is enabled, synced privately through Apple's CloudKit private database tied to your Apple ID.</p>
+    <p>We have no access to your private iCloud database and cannot read, export, or recover your vault contents.</p>
+
+    <h2>3. Zero-Knowledge Apple Wallet Pass Signing (Optional)</h2>
+    <p>If you choose to tap <strong>Add to Apple Wallet</strong> on a card, Apple's PassKit requires a cryptographic PKCS#7 signature generated with our Apple Pass Type ID certificate. To protect your privacy:</p>
+    <ul>
+      <li>The App builds <code>pass.json</code>, all images, and the final <code>.pkpass</code> archive exclusively on your device.</li>
+      <li>Only a ~300-byte <code>manifest.json</code> containing anonymous SHA-1 file hashes (and an Apple App Attest hardware assertion proving the request comes from a genuine copy of the App) is transmitted over HTTPS to our stateless signing endpoint.</li>
+      <li>Your card number, PIN, balance, merchant name, and notes are <strong>never</strong> transmitted to our server.</li>
+      <li>Our signing endpoint computes the detached signature in memory and discards the request immediately; no database records or user profiles are created. Standard infrastructure request handling (such as IP-based rate limiting) is used strictly to prevent abuse.</li>
+    </ul>
+
+    <h2>4. Camera, Photo Library, PDFs, and Face ID</h2>
+    <ul>
+      <li><strong>Camera &amp; Barcode Scanner / Vision OCR:</strong> Used only when you scan a barcode or trigger Smart Auto-Fill. Text and barcode recognition runs 100% on-device using Apple's Vision framework. Images are never uploaded.</li>
+      <li><strong>Photo Library &amp; PDF Import:</strong> Used only when you explicitly pick a custom card logo or import a photo/PDF for local OCR extraction.</li>
+      <li><strong>Face ID / Touch ID:</strong> Handled exclusively by iOS LocalAuthentication. The App never accesses biometric data and only receives a yes/no unlock result from iOS.</li>
+      <li><strong>Notifications:</strong> Expiry reminders are scheduled locally on your device using UserNotifications; no push server tracks your cards.</li>
+    </ul>
+
+    <h2>5. Regional Storefront Detection</h2>
+    <p>On launch, the App checks Apple's StoreKit storefront country code on-device to present the appropriate regional configuration. International users receive the standalone Voucher Box vault without third-party deal feeds or affiliate requests.</p>
+
+    <h2>6. No Analytics, Ads, or Data Sales</h2>
+    <p>Voucher Box contains no third-party advertising SDKs, no behavioral analytics, no cross-app tracking, and no App Tracking Transparency (ATT) tracking. We do not sell or share personal data.</p>
+
+    <h2>7. Purchases</h2>
+    <p>App Store purchases are processed solely by Apple. We do not receive your payment details. Apple's processing is governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
+    <h2>8. Your Rights &amp; Deletion</h2>
+    <p>You control all vault data directly inside the App. Deleting an entry removes it from your device and private iCloud; uninstalling the App removes all local data permanently. If you have questions, email <a href="mailto:home@alexloth.com">home@alexloth.com</a>.</p>
+
+    <h2>9. Changes</h2>
+    <p>We may update this policy when App functionality changes. The latest version is always published at <code>https://voucherbox.alexloth.com/privacy.html</code>.</p>
+  </article>
+</div>
+</body>
+</html>
