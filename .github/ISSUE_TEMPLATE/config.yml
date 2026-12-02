@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Email Support (Private)
+    url: mailto:home@alexloth.com?subject=Voucher%20Box%20Support
+    about: Use email for private questions or anything involving real card details.
+  - name: Privacy Policy
+    url: https://voucherbox.alexloth.com/privacy.html
+    about: How Voucher Box protects your vault with private iCloud and zero-knowledge Apple Wallet signing.
+  - name: Website & FAQ
+    url: https://voucherbox.alexloth.com/
+    about: Overview, screenshots, and frequently asked questions.

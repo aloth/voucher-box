@@ -1,0 +1,29 @@
+name: Feature Request
+description: Suggest an improvement or new feature for Voucher Box
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: Describe the workflow or use case you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      placeholder: How should it work in Voucher Box?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Gift Card Vault & Balances
+        - Apple Wallet Export (.pkpass)
+        - Vision OCR & PDF Import
+        - Checkout Mode & Barcodes
+        - Widgets & Reminders
+        - Security & iCloud Sync
+        - Other

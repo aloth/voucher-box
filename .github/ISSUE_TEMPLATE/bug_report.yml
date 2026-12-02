@@ -1,0 +1,45 @@
+name: Bug Report
+description: Report a bug or issue in Voucher Box
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please **never include real gift card numbers, voucher codes, or PINs** in public issues. For private support, use the email link on the issue chooser.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      placeholder: Describe the issue clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open...
+        2. Tap...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: What did you expect to happen instead?
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      placeholder: e.g. 1.1
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & iOS / iPadOS Version
+      placeholder: e.g. iPhone 16 Pro, iOS 18.4
+    validations:
+      required: true
