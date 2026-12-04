@@ -37,26 +37,27 @@ a{color:#047857}
   <a class="back" href="index.html">&larr; Back to Voucher Box</a>
   <article class="card">
     <h1>Privacy Policy</h1>
-    <p class="meta"><strong>App:</strong> Voucher Box (iOS / iPadOS) &middot; <strong>Effective Date:</strong> December 2, 2026</p>
+    <p class="meta"><strong>App:</strong> Voucher Box (iOS / iPadOS) &middot; <strong>Effective Date:</strong> December 4, 2026</p>
 
     <div class="highlight">
-      <strong>Short version:</strong> Your gift cards, voucher codes, PINs, balances, spend history, and custom photos stay on your device and in your personal iCloud. We run zero ad trackers, zero analytics SDKs, and require no user account.
+      <strong>Short version:</strong> Your gift cards, voucher codes, PINs, balances, spend history, custom colors, and photos stay on your device and in your personal iCloud. We run zero ad trackers, zero analytics SDKs, and require no user account.
     </div>
 
     <h2>1. Controller</h2>
     <p>Voucher Box ("the App") is operated by Alexander Loth ("we", "us", or "our"). Contact: <a href="mailto:home@alexloth.com">home@alexloth.com</a>. We comply with applicable data protection laws including GDPR and CCPA.</p>
 
     <h2>2. Data Stored Locally and in Your Personal iCloud</h2>
-    <p>All gift cards, promo codes, renewal deadlines, remaining balances, spend history entries, notes, and optional custom card logos you enter are stored locally in the App's iOS sandbox (SwiftData) and, when iCloud Sync is enabled, synced privately through Apple's CloudKit private database tied to your Apple ID.</p>
+    <p>All gift cards, promo codes, renewal deadlines, remaining balances, spend history entries, notes, and optional custom card logos you enter are stored locally in the App's iOS sandbox (SwiftData) and, when iCloud Sync is enabled, synced privately through Apple's CloudKit private database tied to your Apple ID. Optional per-card color selections sync privately via Apple's iCloud Key-Value Storage (<code>NSUbiquitousKeyValueStore</code>).</p>
     <p>We have no access to your private iCloud database and cannot read, export, or recover your vault contents.</p>
 
     <h2>3. Zero-Knowledge Apple Wallet Pass Signing (Optional)</h2>
-    <p>If you choose to tap <strong>Add to Apple Wallet</strong> on a card, Apple's PassKit requires a cryptographic PKCS#7 signature generated with our Apple Pass Type ID certificate. To protect your privacy:</p>
+    <p>If you choose to add or update a card in Apple Wallet, Apple's PassKit requires a cryptographic PKCS#7 signature generated with our Apple Pass Type ID certificate. To protect your privacy:</p>
     <ul>
-      <li>The App builds <code>pass.json</code>, all images, and the final <code>.pkpass</code> archive exclusively on your device.</li>
+      <li>The App builds <code>pass.json</code>, all images, and the final <code>.pkpass</code> archive exclusively on your device. PINs are excluded from Apple Wallet passes unless you explicitly opt in on that card.</li>
       <li>Only a ~300-byte <code>manifest.json</code> containing anonymous SHA-1 file hashes (and an Apple App Attest hardware assertion proving the request comes from a genuine copy of the App) is transmitted over HTTPS to our stateless signing endpoint.</li>
       <li>Your card number, PIN, balance, merchant name, and notes are <strong>never</strong> transmitted to our server.</li>
       <li>Our signing endpoint computes the detached signature in memory and discards the request immediately; no database records or user profiles are created. Standard infrastructure request handling (such as IP-based rate limiting) is used strictly to prevent abuse.</li>
+      <li>Checking whether a pass is already in Apple Wallet, opening it, updating it in place, or removing it when redeemed happens locally via iOS PassKit.</li>
     </ul>
 
     <h2>4. Camera, Photo Library, PDFs, and Face ID</h2>

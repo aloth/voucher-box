@@ -1,27 +1,27 @@
-# Voucher Box - Private Gift Card Vault for iPhone & iPad
+# Voucher Box - Every Gift Card. Always Ready.
 
-Keep every gift card, voucher code, remaining balance, and expiry deadline in one private iCloud vault.
+Keep your gift cards, voucher codes, remaining balances, and expiry dates in one calm, private vault for iPhone and iPad.
 
 - **Website:** [voucherbox.alexloth.com](https://voucherbox.alexloth.com/)
 - **Privacy Policy:** [voucherbox.alexloth.com/privacy.html](https://voucherbox.alexloth.com/privacy.html)
 - **App Store:** [Download Voucher Box](https://apps.apple.com/app/id6840461979)
 - **Issues & Feature Requests:** [GitHub Issues](https://github.com/aloth/voucher-box/issues)
 
-## Key Features
+## Designed for Checkout
 
-- **Multi-Currency Gift Card Vault:** Track balances cleanly per ISO currency (`USD`, `EUR`, `GBP`, `CHF`, `CAD`, `AUD`, `JPY`, and more) with zero misleading cross-currency sums.
-- **Partial-Spend Tracking & History:** Log partial redemptions in one tap, monitor remaining balance progress bars, and keep a timestamped spend log per card.
-- **Zero-Knowledge Apple Wallet Export:** Build `.pkpass` files locally on-device; only anonymous SHA-1 manifest hashes are signed via Apple App Attest so your card numbers, PINs, and balances never leave your iPhone.
-- **Full-Screen Checkout Mode:** High-contrast Code 128 and QR barcodes with automatic screen brightness boost and quick PIN copy.
-- **On-Device Vision OCR & PDF Import:** Extract merchant name, card number, PIN, balance, currency, expiry date, and barcodes from a card photo, screenshot, or PDF entirely offline.
-- **Face ID / Touch ID Vault Lock:** Optional biometric lock with instant App Switcher privacy blur.
-- **Custom Card Logos:** Optionally attach a logo or photo from your Photo Library for any card.
-- **Private iCloud Sync & Widgets:** Sync across iPhone and iPad via your personal CloudKit database, with Home Screen and Lock Screen widgets and local expiry notifications.
+- **Always Know What Is Left:** Deduct partial purchases in a tap, see your remaining balance bar update immediately, and keep a clean history for every card. Cards at zero automatically move to Redeemed.
+- **Apple Wallet, Kept Private:** Add cards straight to Apple Wallet for instant access from the Lock Screen. See which cards are already in Wallet, open them in a tap, and watch balances update automatically whenever you log a spend - while your card numbers, PINs, and balances stay on your iPhone.
+- **Full-Screen Checkout Mode:** One tap brings up a crisp, bright barcode (Code 128, QR, Aztec, or PDF417), copyable PIN, and quick spend logging right after you pay.
+- **Effortless Card Scanning:** Snap a physical card, pick a screenshot, or import an e-gift PDF. Merchant, card number, PIN, balance, currency, expiry date, and barcode fill in automatically on your device.
+- **Made to Feel Yours:** Choose from 8 curated card colors (matched in Apple Wallet) or attach your own logo or photo.
+- **Multi-Currency, Kept Separate:** Track USD, EUR, GBP, CHF, CAD, AUD, JPY, TWD, CNY, KRW, BRL, MXN, and more - totaled cleanly per currency, never mixed together.
+- **Private by Design:** Optional Face ID or Touch ID lock, private iCloud sync across iPhone and iPad, Home Screen and Lock Screen widgets, and timely expiry reminders. No account, no subscriptions, no ads.
+- **11 Languages:** Available in English, German, Spanish, French, Italian, Dutch, Portuguese, Japanese, Korean, Simplified Chinese, and Traditional Chinese.
 
 ## Support
 
-Found a bug or have a feature request? Please [open an issue](https://github.com/aloth/voucher-box/issues) or email `home@alexloth.com`.
+Found a bug or have an idea for Voucher Box? [Open an issue](https://github.com/aloth/voucher-box/issues) or email `home@alexloth.com`.
 
 ---
 
-*Note: This repository hosts the public website, documentation, privacy policy, and issue tracker for Voucher Box. The iOS application source code is maintained privately.*
+*This repository hosts the public website, documentation, privacy policy, and issue tracker for Voucher Box. The iOS application source code is maintained privately.*
