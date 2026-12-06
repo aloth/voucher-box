@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Voucher Box - Every Gift Card. Always Ready.</title>
-<meta name="description" content="Keep every gift card, voucher code, remaining balance, and expiry date in one private vault for iPhone and iPad. Works seamlessly with Apple Wallet, scans cards right on your device, and syncs privately with iCloud. No account, no subscription, no ads.">
+<meta name="description" content="Keep every gift card, voucher code, remaining balance, and expiry date in one private vault for iPhone, iPhone Duo, iPad, and Mac. Features on-device Apple Foundation Models Smart Auto-Fill (iOS 26+), 200+ brand offline directory, adaptive Split-Screen Vault &amp; Inspector, and Apple Wallet sync. No account, no subscription, no ads.">
 <meta property="og:site_name" content="Voucher Box">
 <meta property="og:title" content="Voucher Box - Every Gift Card. Always Ready.">
-<meta property="og:description" content="A calm, private gift card vault for iPhone and iPad. Track partial balances, scan cards on-device, personalize card colors, and keep passes effortlessly up to date in Apple Wallet.">
+<meta property="og:description" content="A calm, private gift card vault for iPhone, iPhone Duo, iPad, and Mac. On-device Apple Foundation Models Smart Auto-Fill, adaptive split-screen Vault &amp; Inspector, partial-spend breakdown, and Apple Wallet sync.">
 <meta property="og:image" content="https://voucherbox.alexloth.com/img/app-icon.png">
 <meta property="og:url" content="https://voucherbox.alexloth.com/">
 <meta property="og:type" content="website">
@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@xlth">
 <meta name="twitter:title" content="Voucher Box - Every Gift Card. Always Ready.">
-<meta name="twitter:description" content="Private gift card vault for iPhone and iPad with Apple Wallet sync, instant checkout barcodes, on-device card scanning, and 11 languages.">
+<meta name="twitter:description" content="Private gift card vault for iPhone, iPhone Duo, iPad, and Mac with on-device Apple Foundation Models Smart Auto-Fill, adaptive split-screen Vault &amp; Inspector, Apple Wallet sync, and 11 languages.">
 <meta name="twitter:image" content="https://voucherbox.alexloth.com/img/app-icon.png">
 <meta name="apple-itunes-app" content="app-id=6840461979">
 <meta name="theme-color" content="#047857">
@@ -144,6 +144,18 @@ a{color:inherit;text-decoration:none}
 @media(min-width:1100px){
   .shot-grid{justify-content:center;overflow-x:visible}
 }
+.wide-grid{
+  display:grid;grid-template-columns:1.25fr 1fr;gap:22px;
+  max-width:1040px;margin:28px auto 0;
+}
+.wide-card{
+  background:#fff;border:1px solid var(--slate-200);border-radius:18px;
+  padding:18px;text-align:center;
+}
+.wide-card img{width:100%;height:auto;border-radius:12px;display:block;margin:0 auto 12px}
+.wide-card strong{display:block;font-size:0.98rem;font-weight:700;color:var(--slate-900);margin-bottom:4px}
+.wide-card span{display:block;font-size:0.86rem;color:var(--muted)}
+@media(max-width:780px){.wide-grid{grid-template-columns:1fr}}
 
 /* Sections */
 section{padding:76px 20px}
@@ -255,10 +267,10 @@ footer{
 <header class="hero">
   <div class="hero-inner">
     <img class="hero-icon" src="img/app-icon.png" alt="Voucher Box icon">
-    <div class="pill">Private iCloud Vault &middot; Apple Wallet &middot; 11 Languages</div>
+    <div class="pill">iPhone, iPhone Duo, iPad &amp; Mac &middot; Apple Wallet &middot; On-Device Smart Auto-Fill</div>
     <h1>Every gift card. <span>Always ready.</span></h1>
     <p class="lead">
-      A calm, private home for your gift cards, voucher codes, and renewal deadlines on iPhone and iPad. Track what is left, add cards to Apple Wallet in a tap, and check out in seconds.
+      A calm, private home for your gift cards, voucher codes, and renewal deadlines on iPhone, iPhone Duo, iPad, and Mac. Scan cards with on-device Apple Foundation Models Smart Auto-Fill (iOS 26+), track partial balances, and add passes to Apple Wallet in a tap.
     </p>
     <div class="hero-actions">
       <a class="btn-primary" href="https://apps.apple.com/app/id6840461979">
@@ -297,6 +309,18 @@ footer{
         <span>Beautiful in Dark Mode</span>
       </div>
     </div>
+    <div class="wide-grid">
+      <div class="wide-card">
+        <img src="img/shot-iphone-duo.png" alt="Voucher Box 1.3 on iPhone Duo showing the split-screen Vault and live card Inspector" width="1100" height="774" loading="lazy">
+        <strong>iPhone Duo Split-Screen Vault</strong>
+        <span>Browse your banknote-guilloche balance deck beside a live card inspector and Apple Wallet controls.</span>
+      </div>
+      <div class="wide-card">
+        <img src="img/shot-ipad-13.png" alt="Voucher Box 1.3 on iPad 13-inch showing the Split-Screen Vault and Inspector workspace" width="900" height="1200" loading="lazy">
+        <strong>iPad 13&quot; &amp; Mac Workspace</strong>
+        <span>Adaptive split-screen Vault &amp; Inspector with partial-spend breakdowns and multi-currency grouping.</span>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -312,23 +336,23 @@ footer{
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
         </div>
         <h3>Always Know What Is Left</h3>
-        <p>Log a partial purchase in one tap and watch your balance bar update live. Every card keeps its own spend history, and redeemed cards tidy themselves away automatically.</p>
+        <p>Log a partial purchase in one tap and see a compact Initial, Spent, and Remaining breakdown alongside a live balance bar. Every card keeps its spend history, and redeemed cards tidy themselves away automatically.</p>
       </div>
 
       <div class="card">
         <div class="icon-box" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a2 2 0 0 1 2-2h2"/><path d="M16 3h2a2 2 0 0 1 2 2v2"/><path d="M20 17v2a2 2 0 0 1-2 2h-2"/><path d="M8 21H6a2 2 0 0 1-2-2v-2"/><line x1="7" y1="8" x2="7" y2="16"/><line x1="11" y1="8" x2="11" y2="16"/><line x1="15" y1="8" x2="15" y2="16"/></svg>
         </div>
-        <h3>Checkout in a Single Tap</h3>
-        <p>Full-Screen Checkout Mode boosts your display brightness automatically for Code 128, QR, Aztec, and PDF417 barcodes - with one-tap PIN copy and instant spend logging right after you scan.</p>
+        <h3>Checkout &amp; Banknote Craft</h3>
+        <p>Full-Screen Checkout Mode boosts display brightness for Code 128, QR, Aztec, and PDF417 barcodes with one-tap PIN copy, instant spend logging, and refined banknote-style guilloche artwork across your balance deck and Checkout Pass.</p>
       </div>
 
       <div class="card">
         <div class="icon-box" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a2 2 0 0 1 2-2h2"/><path d="M16 3h2a2 2 0 0 1 2 2v2"/><path d="M20 17v2a2 2 0 0 1-2 2h-2"/><path d="M8 21H6a2 2 0 0 1-2-2v-2"/><line x1="5" y1="12" x2="19" y2="12"/><path d="M8 8h5"/><path d="M8 16h8"/></svg>
         </div>
-        <h3>Scan Any Card or PDF</h3>
-        <p>Take a photo of a plastic card, pick a screenshot, or import an e-gift PDF. Store name, card number, PIN, balance, expiry date, and barcode fill in automatically - completely offline.</p>
+        <h3>On-Device Smart Auto-Fill</h3>
+        <p>Snap a card, pick a screenshot, or import an e-gift PDF. Powered by Apple Foundation Models (on supported iOS 26+ devices), a 200+ brand offline directory, and upgraded local OCR, store name, code, PIN, balance, and expiry fill in completely offline.</p>
       </div>
 
       <div class="card">
@@ -351,8 +375,8 @@ footer{
         <div class="icon-box" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="3"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.5"/></svg>
         </div>
-        <h3>Private Across Your Devices</h3>
-        <p>Lock your vault with Face ID or Touch ID, stay ahead of expiry dates with local reminders and widgets, and sync seamlessly between iPhone and iPad through your own iCloud.</p>
+        <h3>Adaptive Vault Across Devices</h3>
+        <p>Use the adaptive Split-Screen Vault &amp; Inspector on iPhone Duo, iPad, and Apple Silicon Mac, lock your vault with Face ID or Touch ID, and sync privately through your own iCloud.</p>
       </div>
     </div>
   </div>
@@ -426,7 +450,7 @@ footer{
       </details>
       <details>
         <summary>How does Smart Auto-Fill work?</summary>
-        <p>Tap Camera, Photo, or PDF when adding a card. Voucher Box reads barcodes and extracts the store name, card number, PIN, balance, currency, and expiry date right on your device, completely offline.</p>
+        <p>Tap Camera, Photo, or PDF when adding a card. Voucher Box combines Apple Foundation Models (on supported iOS 26+ devices), a built-in offline directory of 200+ major brands, and local Vision OCR to extract the store name, card number, PIN, balance, currency, expiry date, and redemption notes right on your device, completely offline.</p>
       </details>
       <details>
         <summary>Where can I report a bug or suggest a feature?</summary>
@@ -438,7 +462,7 @@ footer{
 
 <footer>
   <div class="footer-inner">
-    <div>&copy; 2026 Alexander Loth &middot; Voucher Box for iPhone &amp; iPad</div>
+    <div>&copy; 2026 Alexander Loth &middot; Voucher Box for iPhone, iPhone Duo, iPad &amp; Mac</div>
     <div class="footer-links">
       <a href="privacy.html">Privacy Policy</a>
       <a href="https://github.com/aloth/voucher-box">GitHub</a>
